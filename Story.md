@@ -11,8 +11,6 @@ Story for
 Project Name: Criminal Counter
 
 
-***
-
 	Our protagonist is an officer-on-duty in a police department sited in Rotterdam. The name of the officer is Daan. Daan sits in the office, and watches the screen which shows relevant information from the area under jurisdiction of his police department, while also staying close to the phone. A wireless communicator for access to the radio network of patrolling policemen is also nearby.
 
 	On Daan’s screen, an alert pops-up. The alert is an event, showing that a criminal case has occurred, so it is up to the police force to solve the problem.

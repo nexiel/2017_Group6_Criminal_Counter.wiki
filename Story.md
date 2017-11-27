@@ -2,12 +2,16 @@ Project GEO1005 2017-2018
 Spatial Decision Support for Planning and Manajement
 
 Group number: 6
+
 Student: Shenglan Du, Davey Oldenburg, Nikos Tzounakos
+
 Student number: 4718291, 4204697, 4744268
 
 Story for
 Project Name: Criminal Counter
 
+
+***
 
 	Our protagonist is an officer-on-duty in a police department sited in Rotterdam. The name of the officer is Daan. Daan sits in the office, and watches the screen which shows relevant information from the area under jurisdiction of his police department, while also staying close to the phone. A wireless communicator for access to the radio network of patrolling policemen is also nearby.
 
@@ -22,3 +26,4 @@ Project Name: Criminal Counter
 	The final result of this procedure is that Daan knows exactly who has to go where, how much time it takes them to get to that position, and when the whole area will be closed-off by police. Then, he can inform everyone on site what they are supposed to do, and where to go.
 
 	When the particular case is closed, Daan can again go to the main screen, and be on alert for any new cases that might occur.
+

@@ -14,7 +14,10 @@
     1. class
 
   * Police Stations (points .shp File)
-    1. 
+    1. id
+    1. Available Policemen
+
+
 
 ### **Dynamic Layers**
 

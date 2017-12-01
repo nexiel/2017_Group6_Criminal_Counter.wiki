@@ -1,1 +1,1 @@
-![](https://github.com/nexiel/2017_Group6_Criminal_Counter/blob/master/Flowchart.pdf)
+![](https://github.com/nexiel/2017_Group6_Criminal_Counter/blob/master/Flowchart.png)

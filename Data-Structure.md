@@ -7,7 +7,6 @@
   * Road Network (lines .shp File)
     1. id (_Type: int_)
     1. name (_Type: string _)
-    1. class (_Type: string _)
 
   * Buildings (polygons .shp File)
     1. id (_Type: int _)

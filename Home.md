@@ -3,6 +3,8 @@ Criminal Counter is a Python based plugin for QGIS 2.18. The plugin will be deve
 
 The plugin allows the user to help create road blockades for numerous occasions. It assigns the closes available policemen to create this blockade. The plugin contains as well an overview of cases, as an analysis tool and a possibility to report the process.
 
+![](https://github.com/nexiel/2017_Group6_Criminal_Counter/blob/master/Flowchart.png)
+
 ## Introduction
 * **Introduction** is about the goal of the plugin for its user.
 * **Use Case** is the fictive story about the occasion of creating for this plugin.

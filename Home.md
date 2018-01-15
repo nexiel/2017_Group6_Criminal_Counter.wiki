@@ -11,7 +11,7 @@ The plugin allows the user to help create road blockades for numerous occasions.
 * **Visualisation** is an overview of the different steps of the plugin.
 * **Future Improvement** sums a list of nice improvements the authors wanted to make, but were not able to.
 
-## Autors
+## Authors
 
 Students:
 * Shenglan Du (Student Number: 4718291)

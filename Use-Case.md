@@ -1,4 +1,4 @@
-The following is an example 
+_The following is an example of a possible use case of this plugin._
 
 Our protagonist is an officer-on-duty in a police department sited in Rotterdam. The name of the officer is Daan. Daan sits in the office, and watches the screen which shows relevant information from the area under jurisdiction of his police department, while also staying close to the phone. A wireless communicator for access to the radio network of patrolling policemen is also nearby.
 

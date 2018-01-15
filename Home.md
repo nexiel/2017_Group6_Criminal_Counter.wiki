@@ -3,10 +3,15 @@ Criminal Counter is a Python based plugin for QGIS 2.18. The plugin will be deve
 
 The plugin allows the user to help create road blockades for numerous occasions. It assigns the closes available policemen to create this blockade. The plugin contains as well an overview of cases, as an analysis tool and a possibility to report the process.
 
-##Introduction
+## Introduction
+* **Introduction** is about the goal of the plugin for its user.
+* **Use Case** is the fictive story about the occasion of creating for this plugin.
+* **How to** provides information on how to install the plugin and the requirements.
+* **Data** gives an overview of all layer attribute and a flowchart of the data.
+* **Visualisation** is an overview of the different steps of the plugin.
+* **Future Improvement** sums a list of nice improvements the authors wanted to make, but were not able to.
 
-
-##Autors
+## Autors
 
 Students:
 * Shenglan Du (Student Number: 4718291)

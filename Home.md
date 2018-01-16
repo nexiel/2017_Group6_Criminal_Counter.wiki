@@ -8,7 +8,7 @@ The plugin allows the user to help create road blockades for numerous occasions.
 1.  **Introduction** is about the goal of the plugin for its user.
 1.  **Use Case** is the fictive story about the occasion of creating for this plugin.
 1.  **How to** provides information on how to install the plugin and the requirements.
-1.  **Data** gives an overview of all layer attribute and a flowchart of the data.
+1.  **Data & Analysis** gives an overview of all layer attribute and a flowchart of the data.
 1.  **Visualisation** is an overview of the different steps of the plugin.
 1.  **Future Improvement** sums a list of nice improvements the authors wanted to make, but were not able to.
 

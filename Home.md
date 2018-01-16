@@ -1,4 +1,4 @@
-![](https://github.com/nexiel/2017_Group6_Criminal_Counter/blob/master/criminal_counter/Logo_Criminal_Counter.png)
+                             ![](https://github.com/nexiel/2017_Group6_Criminal_Counter/blob/master/criminal_counter/Logo_Criminal_Counter.png)
 
 Criminal Counter is a Python based plugin for QGIS 2.18. The plugin will be developed for subject GEO1005 Spatial Decision Support Systems (SDSS) for Planning and Crisis Management at the University of Technology in Delft. More information about this course can be found in the studyguide of the TU Delft.
 
